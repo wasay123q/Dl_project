@@ -1,0 +1,29 @@
+Per-crop totals (classification, after exclusions):
+  cotton  labels= 5 images= 2379 groups= 2345 imbalance(max/min images)=42.5
+  maize   labels= 4 images=  457 groups=  364 imbalance(max/min images)=1.7
+  tomato  labels=10 images= 4057 groups= 1936 imbalance(max/min images)=6.7
+
+Out-of-scope (PlantCity other crops) images: 6833
+Excluded images: 169
+
+                                   images  unique_groups               sources  median_long_side  train_images  val_images  test_images
+crop   label                                                                                                                           
+cotton cotton__american_bollworm       38             36             cotton_pb               260            26           6            6
+       cotton__diseased              1275           1264             cotton_pb               691           893         191          191
+       cotton__fusarium_wilt           39             39             cotton_pb               262            27           6            6
+       cotton__healthy                997            976             cotton_pb               694           698         150          149
+       cotton__mealybug                30             30             cotton_pb               261            21           5            4
+maize  maize__fungal_leaf_disease      82             58             plantcity              1000            57          12           13
+       maize__gray_leaf_spot          128            104             plantcity              1000            90          19           19
+       maize__healthy                 141            113             plantcity              1000            98          22           21
+       maize__holcus_leaf_spot        106             89             plantcity              1000            74          15           17
+tomato tomato__bacterial_spot         400            162             plantcity              1200           280          60           60
+       tomato__early_blight           510            222  plantcity, tomato_pk              1200           359          76           75
+       tomato__fusarium_wilt           86             41             plantcity               800            60          15           11
+       tomato__healthy                537            321  plantcity, tomato_pk              1200           377          80           80
+       tomato__late_blight            397            181  plantcity, tomato_pk              1200           279          60           58
+       tomato__leaf_curl_virus        493            209  plantcity, tomato_pk              1200           346          74           73
+       tomato__leaf_miner             400            103             plantcity              1200           281          58           61
+       tomato__leaf_mold              579            319  plantcity, tomato_pk              1200           403          88           88
+       tomato__septoria_leaf_spot     531            254  plantcity, tomato_pk              1200           373          80           78
+       tomato__spider_mites           124            124             plantcity               800            87          19           18

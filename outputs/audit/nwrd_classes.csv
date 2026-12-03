@@ -1,0 +1,5 @@
+class_dir,images,unreadable,groups,median_w,median_h
+train/masks,90,0,75,4608.0,4000.0
+train/images,90,0,83,4608.0,4000.0
+test/masks,10,0,10,4608.0,4000.0
+test/images,10,0,10,4608.0,4000.0

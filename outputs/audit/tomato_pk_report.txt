@@ -1,0 +1,38 @@
+Dataset: tomato_pk
+Root: D:\DL project\data\raw\tomato_pk\Dataset (raw)
+Image files: 830   Non-image files: 0
+Unreadable: 0
+Class folders: 6
+Imbalance ratio (max/min class): 2.4
+Files in exact-duplicate sets (MD5): 84
+Groups after near-duplicate merge (pHash <= 6): 774  (files in multi-image groups: 110)
+
+Extensions:
+ext
+.jpg     829
+.jpeg      1
+
+Colour modes:
+mode
+RGB    830
+
+Width / height:
+        width  height
+count   830.0   830.0
+mean   1432.0  1529.0
+std    1236.0  1435.0
+min     150.0   143.0
+25%     480.0   416.0
+50%     800.0  1036.0
+75%    3000.0  3018.0
+max    4416.0  4160.0
+
+Per class folder:
+                               images  unreadable  groups  median_w  median_h
+class_dir                                                                    
+Tomato_Septoria_leaf_spot         195           0     170     600.0     574.0
+Tomato_mold_leaf                  186           0     186     780.0    1040.0
+Tomato_Healthy_leaf               137           0     130    2758.0    2592.0
+Tomato_Early_blight_leaf          119           0     113    3000.0    2250.0
+Tomato_leaf_late_blight           113           0     103     750.0     608.0
+Tomato_leaf_yellow_curl_virus      80           0      78    1024.0     931.5

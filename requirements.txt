@@ -1,0 +1,16 @@
+# GPU PyTorch (CUDA 13.4 build; needs NVIDIA driver supporting CUDA 13.4):
+#   python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu134
+# then:
+#   python -m pip install -r requirements.txt
+torch>=2.15
+torchvision>=0.29
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+opencv-python
+timm
+# notebooks
+ipykernel
+notebook

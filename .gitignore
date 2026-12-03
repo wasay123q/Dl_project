@@ -1,0 +1,39 @@
+# ---- Datasets (GBs; download them yourself, see data/README.md) ----
+data/raw/
+# exported image folders are rebuilt by scripts/export_dataset.py; keep only their manifest + README
+data/final/*
+!data/final/manifest.csv
+!data/final/README.md
+*.zip
+*.rar
+*.7z
+
+# ---- Training outputs ----
+runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Office temp files ----
+~$*

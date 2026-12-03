@@ -1,0 +1,28 @@
+class_dir,images,unreadable,groups,median_w,median_h
+train/diseased cotton plant,815,0,807,617.0,617.0
+train/Healthy cotton leaf,427,0,425,691.0,691.0
+train/Healthy cotton plant,421,0,406,694.0,694.0
+train/diseased cotton leaf,288,0,288,694.0,694.0
+val/diseased cotton plant,78,0,78,617.0,617.0
+val/Healthy cotton plant,66,0,66,694.0,694.0
+val/Healthy cotton leaf,66,0,66,694.0,694.0
+val/diseased cotton leaf,43,0,43,694.0,694.0
+test/diseased cotton leaf,26,0,25,1836.0,4080.0
+test/diseased cotton plant,25,0,24,1836.0,4080.0
+train/Fusarium,21,0,21,255.0,198.0
+train/american bollworm,20,0,20,259.0,194.0
+train/Mealybug,20,0,20,261.0,187.5
+test/Healthy cotton plant,11,0,11,1836.0,4080.0
+val/american bollworm,9,0,9,259.0,194.0
+test/Fusarium,9,0,9,261.0,193.0
+test/american bollworm,9,0,9,262.0,181.0
+val/Fusarium,9,0,9,266.0,189.0
+test/Healthy cotton leaf,8,0,8,1836.0,4080.0
+train/thrips,8,0,8,270.5,183.0
+val/Mealybug,5,0,5,247.0,204.0
+test/Mealybug,5,0,5,273.0,185.0
+test/thrips,3,0,3,251.0,201.0
+val/thrips,3,0,3,265.0,190.0
+test/red anti,1,0,1,1836.0,4080.0
+train/red anti,1,0,1,1836.0,4080.0
+val/red anti,1,0,1,1836.0,4080.0

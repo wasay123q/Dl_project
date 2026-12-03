@@ -1,0 +1,40 @@
+Dataset: nwrd
+Root: D:\DL project\data\raw\nwrd
+Image files: 200   Non-image files: 0
+Unreadable: 0
+Class folders: 4
+Imbalance ratio (max/min class): 9.0
+Files in exact-duplicate sets (MD5): 2
+Groups after near-duplicate merge (pHash <= 6): 176  (files in multi-image groups: 41)
+Publisher split folders: {'train': 180, 'test': 20}
+LEAKAGE: 2 duplicate groups (4 files) span more than one given split
+  test images with a duplicate in train: 10.0%
+
+Extensions:
+ext
+.jpg    100
+.png    100
+
+Colour modes:
+mode
+RGB    100
+L      100
+
+Width / height:
+        width  height
+count   200.0   200.0
+mean   4584.0  4029.0
+std    1080.0   504.0
+min    2536.0  2844.0
+25%    3456.0  3456.0
+50%    4608.0  4000.0
+75%    6016.0  4608.0
+max    6016.0  4608.0
+
+Per class folder:
+              images  unreadable  groups  median_w  median_h
+class_dir                                                   
+train/masks       90           0      75    4608.0    4000.0
+train/images      90           0      83    4608.0    4000.0
+test/masks        10           0      10    4608.0    4000.0
+test/images       10           0      10    4608.0    4000.0

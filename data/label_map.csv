@@ -1,0 +1,33 @@
+source_dataset,original_class,crop,label,action,note
+tomato_pk,Tomato_Early_blight_leaf,tomato,tomato__early_blight,keep,
+tomato_pk,Tomato_Healthy_leaf,tomato,tomato__healthy,keep,
+tomato_pk,Tomato_leaf_late_blight,tomato,tomato__late_blight,keep,
+tomato_pk,Tomato_leaf_yellow_curl_virus,tomato,tomato__leaf_curl_virus,keep,TYLCV; merged with PlantCity leaf_curl (both begomovirus leaf-curl symptoms)
+tomato_pk,Tomato_mold_leaf,tomato,tomato__leaf_mold,keep,
+tomato_pk,Tomato_Septoria_leaf_spot,tomato,tomato__septoria_leaf_spot,keep,
+plantcity,tomato_early_blight,tomato,tomato__early_blight,keep,
+plantcity,tomato_healthy_leaf,tomato,tomato__healthy,keep,
+plantcity,tomato_late_blight,tomato,tomato__late_blight,keep,
+plantcity,tomato_leaf_curl,tomato,tomato__leaf_curl_virus,keep,merged with tomato_pk yellow_curl_virus
+plantcity,tomato_leaf_mold,tomato,tomato__leaf_mold,keep,
+plantcity,tomato_septoria_leaf,tomato,tomato__septoria_leaf_spot,keep,
+plantcity,tomato_bacterial_spot,tomato,tomato__bacterial_spot,keep,PlantCity only
+plantcity,tomato_leaf_miner,tomato,tomato__leaf_miner,keep,PlantCity only; insect pest
+plantcity,tomato spider mites,tomato,tomato__spider_mites,keep,PlantCity only; pest
+plantcity,tomato Fusarium Wilt,tomato,tomato__fusarium_wilt,keep,PlantCity only; subject to min-group rule
+plantcity,tomato verticillium wilt,tomato,,drop,28 unique groups only; several images identical to tomato_late_blight
+plantcity,Corn Normal leaf,maize,maize__healthy,keep,
+plantcity,Corn gray leaf spot,maize,maize__gray_leaf_spot,keep,
+plantcity,Corn holcus_ leaf spot,maize,maize__holcus_leaf_spot,keep,
+plantcity,Corn Fungal leaf,maize,maize__fungal_leaf_disease,keep,fungus not specified by the dataset
+cotton_pb,Healthy cotton leaf,cotton,cotton__healthy,keep,leaf and whole-plant photos merged
+cotton_pb,Healthy cotton plant,cotton,cotton__healthy,keep,leaf and whole-plant photos merged
+cotton_pb,diseased cotton leaf,cotton,cotton__diseased,keep,disease not specified by the dataset; advisory must stay generic
+cotton_pb,diseased cotton plant,cotton,cotton__diseased,keep,disease not specified by the dataset; advisory must stay generic
+cotton_pb,american bollworm,cotton,cotton__american_bollworm,keep,small web-sized images (~260x190)
+cotton_pb,Mealybug,cotton,cotton__mealybug,keep,small web-sized images (~260x190)
+cotton_pb,Fusarium,cotton,cotton__fusarium_wilt,keep,small web-sized images (~260x190)
+cotton_pb,thrips,cotton,,drop,14 images only
+cotton_pb,red anti,cotton,,drop,one image copied into train/val/test; identical to a Healthy cotton plant image
+nwrd,images,wheat,wheat__stripe_rust,segmentation,pixel masks; optional extension (tile conversion in Phase 2)
+plantcity,*,other,out_of_scope,ood,all remaining PlantCity crops: held out for unsupported-image rejection tests
